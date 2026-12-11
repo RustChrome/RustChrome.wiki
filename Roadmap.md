@@ -8,6 +8,11 @@ Canonical version: [`ROADMAP.md`](https://github.com/RustChrome/RustChrome/blob/
 * **0.2.0 Beta** — Windows shell (Win32 + WebView2), privacy hardening on both
   engines, privacy dashboard, everyday features (bookmark import/export, crash
   restore, tab search, session modes, site rules), QA gates and a release pipeline.
+* **0.2.2 / 0.2.3** — release/QA/theme work (see repo releases and docs).
+
+## In progress (0.2.4 draft)
+
+* Fix GitHub issues #11/#12/#13 (GronnFalk preset, Linux frame-load-interrupted handling, Windows chrome.html layout injection).
 
 ## Next
 
