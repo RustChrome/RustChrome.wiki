@@ -1,14 +1,23 @@
 # Known issues
 
-The canonical list is [`docs/QA.md`](https://github.com/RustChrome/RustChrome/blob/main/docs/QA.md).
-This page is the short version (updated for 0.2.4 draft work).
+The canonical list is [`docs/QA.md`](https://github.com/RustChrome/RustChrome/blob/development/docs/QA.md).
+This page is the short version for 0.2.5 beta. The canonical list is
+[`docs/QA.md`](https://github.com/RustChrome/RustChrome/blob/development/docs/QA.md).
+
+## New in 0.2.5
+
+* Fixed: bookmark titles and URLs can no longer inject markup into the internal
+  bookmarks page, and non-HTTP(S) URLs are not clickable (PR #17).
+* Fixed: #16 (Linux custom title bar) and #18 (deleted Windows shortcut opens
+  Explorer) in 0.2.5.
 
 ## Bugs
 
 1. **Linux ignores per-site permission rules.** They are stored and enforced on
    Windows only; the GTK shell denies every permission request.
-2. **Linux has no settings UI** for session mode, search engines or site rules. The
-   preferences exist and are read; there is no control to change them. (Windows has a settings surface; GronnFalk preset was added to shared core for 0.2.4.)
+2. **Linux has no settings UI** for session mode or site rules. Search engines are
+   selectable from the main menu now; session mode and site rules are read but
+   have no control.
 3. **Linux has no download manager** — a completion dialog only: no list, no cancel,
    no progress, no resume.
 4. **Recently-closed depth differs**: 20 in the shared core, 10 in the GTK shell.
@@ -33,10 +42,3 @@ On four-core CI runners with software rendering: **306–313 MB** Windows (8
 processes), **474 MB** Linux (3 processes), ~1.9% / ~0.4% of one core idle, startup
 1.9 s Linux and 7.8 s Windows cold. Summed resident memory overcounts shared pages,
 but these are not "lightweight" numbers and the project does not market them as such.
-
-
-## Fixed in 0.2.4 (draft, pending publish)
-
-- #11: Added GronnFalk search engine preset (shared core / Windows picker).
-- #12: Linux GTK no longer shows a false error page for WebKit "Frame load interrupted" cases.
-- #13: Windows chrome UI theme-injection fixed (literal `</style>` comment/injection issue).

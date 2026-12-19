@@ -1,6 +1,6 @@
 # Roadmap
 
-Canonical version: [`ROADMAP.md`](https://github.com/RustChrome/RustChrome/blob/main/ROADMAP.md).
+Canonical version: [`ROADMAP.md`](https://github.com/RustChrome/RustChrome/blob/development/ROADMAP.md).
 
 ## Shipped
 
@@ -8,11 +8,11 @@ Canonical version: [`ROADMAP.md`](https://github.com/RustChrome/RustChrome/blob/
 * **0.2.0 Beta** — Windows shell (Win32 + WebView2), privacy hardening on both
   engines, privacy dashboard, everyday features (bookmark import/export, crash
   restore, tab search, session modes, site rules), QA gates and a release pipeline.
-* **0.2.2 / 0.2.3** — release/QA/theme work (see repo releases and docs).
 
-## In progress (0.2.4 draft)
+## Shipped — 0.2.3 / 0.2.4 / 0.2.5
 
-* Fix GitHub issues #11/#12/#13 (GronnFalk preset, Linux frame-load-interrupted handling, Windows chrome.html layout injection).
+* Themes, search-engine choice and the 0.2.4 UI/media fixes; then the 0.2.5
+  bookmarks-page security fix, setup scripts, landing page and docs refresh.
 
 ## Next
 
